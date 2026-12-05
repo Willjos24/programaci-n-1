@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarea de Arreglos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tarea de Arreglos</h1>
+    <p>Escribe los valores separados por comas o espacios y pulsa el boton.</p>
+  </header>
+
+  <main>
+    <section class="card" data-ejercicio="1" data-cantidad="6">
+      <h2>1. Contar votos aprobatorios</h2>
+      <p>6 puntajes. Cuenta cuantos son mayores o iguales a 50.</p>
+      <input type="text" placeholder="Ej: 50, 49, 80, 10, 100, 51">
+      <button>Calcular</button>
+      <div class="resultado"></div>
+    </section>
+
+    <section class="card" data-ejercicio="2" data-cantidad="5">
+      <h2>2. Suma total de una jornada</h2>
+      <p>Ventas de 5 dias. Calcula el total acumulado.</p>
+      <input type="text" placeholder="Ej: 120.5, 80, 99.9, 45, 200">
+      <button>Calcular</button>
+      <div class="resultado"></div>
+    </section>
+
+    <section class="card" data-ejercicio="3" data-cantidad="7">
+      <h2>3. Mayor y menor con posicion</h2>
+      <p>7 numeros enteros. Muestra mayor y menor con su posicion.</p>
+      <input type="text" placeholder="Ej: 5, 9, -3, 7, 9, 1, 0">
+      <button>Calcular</button>
+      <div class="resultado"></div>
+    </section>
+
+    <section class="card" data-ejercicio="4" data-cantidad="6">
+      <h2>4. Buscar un codigo exacto</h2>
+      <p>6 codigos de participantes y el codigo que quieres buscar.</p>
+      <input type="text" class="valores" placeholder="Ej: 101, 102, 103, 104, 105, 106">
+      <input type="text" class="buscado" placeholder="Codigo a buscar. Ej: 104">
+      <button>Buscar</button>
+      <div class="resultado"></div>
+    </section>
+
+    <section class="card" data-ejercicio="5" data-cantidad="5">
+      <h2>5. Empates en el primer lugar</h2>
+      <p>Votos de 5 participantes. Muestra todos los que alcanzaron el maximo.</p>
+      <input type="text" placeholder="Ej: 10, 25, 25, 8, 25">
+      <button>Calcular</button>
+      <div class="resultado"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
